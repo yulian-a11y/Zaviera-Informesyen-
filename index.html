@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Berita kecerdasan buatan berbahasa Indonesia: kebijakan, industri, riset, pendidikan, dan bisnis.">
+<title>Zaviera Information</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><time id="tanggal"></time>, edisi digital</span>
+    <nav aria-label="Tautan singkat"><a href="#kanal=AI%20Indonesia">AI Indonesia</a> <a href="#kanal=Kebijakan">Kebijakan</a></nav>
+    <form id="cari" role="search">
+      <label class="sr" for="q">Cari berita</label>
+      <input id="q" type="search" placeholder="Cari berita" maxlength="80" autocomplete="off">
+    </form>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap"><a class="logo" href="#">Zaviera <b>Information</b></a></div>
+  <nav class="kanal" aria-label="Kanal"><div class="wrap" id="nav"></div></nav>
+</header>
+
+<p class="ticker wrap" id="ticker"></p>
+
+<main id="konten" class="wrap" tabindex="-1">
+  <noscript><p>Aktifkan JavaScript untuk memuat berita.</p></noscript>
+  <p id="status" role="status">Memuat berita…</p>
+
+  <article id="baca" class="baca" hidden></article>
+
+  <div id="beranda" hidden>
+    <section class="hero" aria-label="Berita utama">
+      <div id="utama"></div>
+      <aside><h2>Berita terkini</h2><ol id="terkini"></ol></aside>
+    </section>
+
+    <section aria-labelledby="h-baru"><h2 id="h-baru">Pilihan redaksi</h2><div class="grid" id="grid-a"></div></section>
+
+    <section class="fokus" id="fokus" aria-labelledby="h-fokus">
+      <h2 id="h-fokus">Ambisi AI Indonesia</h2>
+      <dl>
+        <div><dt>Kedaulatan digital</dt><dd>Di mana data diproses dan siapa yang mengendalikan modelnya.</dd></div>
+        <div><dt>Talenta lokal</dt><dd>Pelatihan, riset kampus, dan peluang kerja di dalam negeri.</dd></div>
+        <div><dt>Dampak ekonomi</dt><dd>Produktivitas UMKM, industri, dan layanan publik.</dd></div>
+        <div><dt>Kesiapan publik</dt><dd>Literasi, perlindungan data, dan akses yang merata.</dd></div>
+      </dl>
+    </section>
+
+    <div class="bawah">
+      <section aria-labelledby="h-lain"><h2 id="h-lain">Lainnya</h2><div class="grid tiga" id="grid-b"></div></section>
+      <aside id="opini-box"><h2>Opini dan analisis</h2><div id="opini"></div></aside>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><h2>Redaksi</h2><p>Zaviera Information meliput kecerdasan buatan dari sudut pandang Indonesia.</p></div>
+    <div><h2>Kanal</h2><p id="nav-kaki"></p></div>
+    <div>
+      <h2>Kebijakan</h2>
+      <details><summary>Privasi</summary><p>Situs ini tidak memasang cookie, pelacak, atau formulir data pribadi. Penyedia hosting dapat mencatat log akses.</p></details>
+      <details><summary>Keamanan</summary><p>Temuan celah keamanan dapat dilaporkan kepada redaksi melalui repositori proyek.</p></details>
+    </div>
+  </div>
+  <p class="wrap">© 2026 Zaviera Information. Hak cipta dilindungi.</p>
+</footer>
+</body>
+</html>
