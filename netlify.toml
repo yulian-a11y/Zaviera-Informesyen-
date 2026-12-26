@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+
+# Header keamanan dan caching diatur di berkas _headers.
+# Navigasi memakai hash (#), jadi rewrite SPA tidak diperlukan.
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
