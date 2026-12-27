@@ -1,5 +1,5 @@
 *{box-sizing:border-box}
-[hidden]{display:none!important}
+[hidden],span.gambar,#ticker:empty{display:none!important}
 body{margin:0;font:16px/1.6 system-ui,sans-serif;background:#fff;color:#14191c}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1080px;margin:auto;padding:0 16px}
@@ -14,12 +14,12 @@ button{padding:8px 14px;border:0;border-radius:6px;background:#14484a;color:#fff
 #nav a[aria-current]{border-color:#fff}
 .tanggal{color:#687276;font-size:.8rem}
 #ticker{display:flex;gap:10px;background:#eaf5f5;padding:10px;border-radius:6px;font-size:.9rem}
-#ticker:empty{display:none}#ticker strong{color:#1f6a6d;white-space:nowrap}
+#ticker strong{color:#1f6a6d;white-space:nowrap}
 h2{font-size:1.1rem;border-left:5px solid #2f8487;padding-left:10px;margin:30px 0 6px}
 h3{margin:2px 0;font-size:1.02rem;line-height:1.4}
 .label{color:#1f6a6d;font-size:.75rem;font-weight:700;text-transform:uppercase}
 small{color:#687276}
-.gambar{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+img.gambar{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
 .utama{margin-top:14px}.utama h3{font-size:1.7rem;line-height:1.25}
 #terkini{list-style:none;margin:0;padding:0;counter-reset:n}
 #terkini li{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid #e4e9ea;counter-increment:n}
@@ -27,7 +27,7 @@ small{color:#687276}
 .daftar .kartu{display:grid;grid-template-columns:minmax(0,1fr);column-gap:14px;padding:14px 0;border-bottom:1px solid #e4e9ea;align-content:start}
 .daftar .kartu:has(img){grid-template-columns:minmax(0,1fr) 120px}
 .daftar .kartu>*{grid-column:1}
-.daftar .kartu>img{grid-column:2;grid-row:1/span 4;aspect-ratio:4/3}
+.daftar .kartu>img.gambar{grid-column:2;grid-row:1/span 4;aspect-ratio:4/3}
 #baca{max-width:720px;margin:auto}#baca h1{line-height:1.25}
 .sumber{background:#eaf5f5;padding:4px 16px;border-radius:8px;overflow-wrap:anywhere}
 footer{background:#14484a;color:#fff;margin-top:40px;padding:20px 0;font-size:.9rem}
