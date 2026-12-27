@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "terbit": "2026-12-27T07:11:29.965Z",
+  "judul": "[Simulasi] Sekolah Fiktif Uji Asisten AI untuk Bantu Guru",
+  "kanal": "AI Indonesia",
+  "ringkasan": "Dalam skenario rekaan ini, sebuah sekolah menguji asisten AI untuk membantu guru menyusun bahan ajar, dengan hasil tetap diperiksa guru.",
+  "isi": [
+   "Sebuah sekolah fiktif, SMP Contoh Nusantara, memulai uji coba asisten berbasis kecerdasan buatan untuk membantu guru menyiapkan bahan ajar. Peristiwa ini rekaan dan hanya dipakai untuk menguji tampilan portal.",
+   "Dalam skenario ini, guru memakai asisten tersebut untuk menyusun rancangan soal latihan dan ringkasan materi. Semua hasil diperiksa dan disunting guru sebelum diberikan kepada siswa.",
+   "Pihak sekolah dalam simulasi ini juga menetapkan bahwa nama, nilai, dan data pribadi siswa tidak boleh dimasukkan ke dalam layanan AI.",
+   "Uji coba akan dinilai dari ketepatan materi, waktu yang dihemat guru, dan tanggapan siswa. Keputusan untuk melanjutkan baru diambil setelah evaluasi."
+  ],
+  "alt": "Simulasi",
+  "sumber": [
+   {
+    "nama": "Kopas dokom",
+    "url": ""
+   }
+  ],
+  "id": "simulasi-sekolah-fiktif-uji-asisten-ai-untuk-bantu-guru-my5ifcts"
+ }
+]
