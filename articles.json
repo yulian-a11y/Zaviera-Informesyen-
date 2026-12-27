@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "sk-hynix-mulai-produksi-massal-hbm4e-lebih-cepat-dari-jadwal-1798373102689",
+    "judul": "SK hynix Mulai Produksi Massal HBM4E Lebih Cepat dari Jadwal",
+    "isi": [
+      "Perusahaan semikonduktor asal Korea Selatan, SK hynix, mengumumkan dimulainya produksi massal HBM4E, memori berkecepatan tinggi untuk mendukung kecerdasan buatan (AI). Perusahaan menyatakan telah merampungkan pengembangan produk tersebut, dengan produksi yang berjalan lebih cepat daripada jadwal semula.",
+      "Pada tahap awal, SK hynix memprioritaskan versi delapan lapis berkapasitas 32 gigabita (GB) untuk menjawab perubahan kebutuhan pelanggan terhadap infrastruktur AI.",
+      "Menurut keterangan perusahaan, HBM4E memiliki kecepatan lebih dari 16 gigabit per detik (Gbps) pada setiap pin. Efisiensi dayanya juga diklaim lebih dari 20 persen di atas generasi sebelumnya, HBM4.",
+      "Peningkatan tersebut diperoleh melalui perpaduan DRAM kelas 10 nanometer generasi keenam, cip dasar 12 nanometer, dan teknologi pengemasan Advanced MR-MUF.",
+      "Dengan produksi yang lebih awal, SK hynix dapat memasok produk kepada pelanggan global untuk menjalani uji kelayakan."
+    ],
+    "kanal": "Global",
+    "ringkasan": "SK hynix memulai produksi massal HBM4E, memori berkecepatan tinggi untuk kecerdasan buatan, lebih cepat daripada jadwal.",
+    "terbit": "2026-12-27T12:05:02.691Z",
+    "gambar": "assets/img/foto-1798373102742.png",
+    "alt": "E",
+    "sumber": [
+      {
+        "nama": "SK hynix Newsroom",
+        "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+      },
+      {
+        "nama": "PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html"
+      },
+      {
+        "nama": "The Korea Herald",
+        "url": "https://www.koreaherald.com/article/10980844"
+      }
+    ]
+  }
+]
