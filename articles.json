@@ -1,5 +1,39 @@
 [
   {
+    "id": "menyunting-video-cukup-dengan-perintah-remotion-dan-hyperfra-1798630075640",
+    "judul": "Menyunting Video Cukup dengan Perintah, Remotion dan HyperFrames Membuka Cara Baru Berkarya",
+    "isi": [
+      "mencakup urutan adegan, teks yang harus tampil, warna identitas media, hingga waktu kemunculan ilustrasi. Untuk liputan berita, naskah sebaiknya sudah diverifikasi sebelum diserahkan kepada agen.\nEmpat cara memakai HyperFrames\nBerdasarkan repositori resminya, HyperFrames tersedia melalui beberapa jalur. Pertama, HyperFrames Studio di peramban, yang dapat digunakan tanpa memasang aplikasi dengan akun HeyGen. Kedua, aplikasi HyperFrames Studio untuk Mac, Windows, dan Linux. Ketiga, melalui agen pemrograman atau antarmuka baris perintah. Keempat, melalui percakapan di Claude, ChatGPT, atau Grok yang masih berstatus beta.\nDalam penggunaan lokal, pengembang menulis adegan dengan HTML, CSS, dan JavaScript. HeyGen menyatakan kerangka kerja tersebut menghasilkan video MP4 secara deterministik dan tidak mewajibkan penggunaan React.\nSelain membuat video baru, HyperFrames juga ditujukan untuk menyunting rekaman milik pengguna dan membuat ulang video. Perubahan dapat diminta secara spesifik, misalnya memperbesar judul, mempercepat potongan, atau mengganti teks takarir.\nHyperFrames Studio menyediakan paket gratis. Menurut repositorinya, akun baru di versi web memperoleh hingga 20.000 kredit satu kali. Adapun paket Pro dipatok 25 dollar AS per bulan dengan 25.000 kredit setiap bulan serta akses ke model video, gambar, suara, dan musik yang lebih lengkap. Ketentuan harga dapat berubah sehingga pengguna perlu memeriksa laman resmi.\nHal yang perlu dicermati media dan perusahaan\nBagi redaksi atau perusahaan, ketentuan lisensi Remotion perlu diperiksa sejak awal. Kelayakan lisensi gratis ditentukan oleh jumlah keseluruhan personel, bukan hanya jumlah orang yang membuat video. Perusahaan berisi 20 orang, misalnya, tetap memerlukan lisensi meskipun hanya satu orang yang memakai Remotion.\nRemotion juga membedakan produksi video biasa dengan otomatisasi. Sistem yang merender video secara terprogram, seperti editor daring atau layanan pembuat video dari perintah teks, pada umumnya tergolong otomatisasi bagi perusahaan yang tidak memenuhi syarat lisensi gratis.\nUntuk agensi, apabila klien hanya menerima berkas video jadi, jumlah karyawan klien tidak turut dihitung. Ketentuannya berbeda jika klien memiliki atau mengoperasikan proyek Remotion tersebut.\nPerlu diperhatikan pula bahwa lisensi Remotion tidak mencakup biaya paten kodek, seperti H.264 atau AAC. Kewajiban terkait paten bergantung pada jenis penggunaan dan wilayah hukum masing-masing.\nImplikasi bagi kreator\nPendekatan video berbasis kode memungkinkan satu rancangan dipakai berulang kali. Media dapat mempertahankan tata letak, warna, dan posisi logo, lalu mengganti judul serta materi untuk berita berikutnya. Cara ini berpotensi membantu menjaga konsistensi tampilan.\nWalaupun demikian, kemudahan teknis tidak menggantikan kerja jurnalistik. Verifikasi narasumber, keberimbangan, pencantuman sumber, dan penilaian atas kelayakan gambar tetap menjadi tanggung jawab redaksi. Ilustrasi buatan AI juga sebaiknya diberi keterangan agar pembaca tidak menganggapnya sebagai dokumentasi peristiwa nyata."
+    ],
+    "kanal": "Global",
+    "ringkasan": "Pembuatan video kini dapat dibantu agen kecerdasan buatan (AI) melalui perintah teks. Remotion memakai React, sedangkan HyperFrames dari HeyGen mengubah HTML menjadi video. Keduanya mempermudah produksi, tetapi hasilnya tetap harus diperiksa manusia.",
+    "terbit": "2026-12-30T11:27:55.641Z",
+    "gambar": "assets/img/foto-1798630075683.jpg",
+    "alt": "Infografik perbandingan Remotion dan HyperFrames untuk penyuntingan video dengan perintah AI. Remotion menggunakan React, gratis bagi individu serta tim hingga tiga orang, dan berbayar untuk tim yang lebih besar. HyperFrames buatan HeyGen menggunakan HTML, bersumber terbuka, dan memiliki aplikasi Studio desktop sejak Oktober 2026. Hasil kerja AI wajib diperiksa, mulai dari fakta, ejaan, hingga izin penggunaan musik dan gambar.",
+    "sumber": [
+      {
+        "nama": "Remotion, tanya jawab lisensi",
+        "url": "https://www.remotion.dev/docs/license/faq"
+      },
+      {
+        "nama": "Remotion, tentang perusahaan",
+        "url": "https://www.remotion.dev/about"
+      },
+      {
+        "nama": "Remotion, Agent Skills",
+        "url": "https://www.remotion.dev/docs/agents/skills"
+      },
+      {
+        "nama": "HeyGen, pembaruan Oktober 2026",
+        "url": "https://www.heygen.com/blog/heygen-october-2026-release"
+      },
+      {
+        "nama": "HyperFrames, repositori GitHub",
+        "url": "https://github.com/heygen-com/hyperframes"
+      }
+    ]
+  },
+  {
     "id": "megaspeed-didakwa-di-singapura-dalam-kasus-server-bercip-nvi-1798433368972",
     "judul": "Megaspeed Didakwa di Singapura dalam Kasus Server Bercip Nvidia",
     "isi": [
